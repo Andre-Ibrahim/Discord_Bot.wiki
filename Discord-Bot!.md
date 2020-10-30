@@ -12,8 +12,8 @@ It enables users to interact with pre-set messages from the Discord Bot by typin
 ### **Anthony Dagher - _Assistant to the Lead_** 
 * Hey! I'm the assistant manager, Andre forced me to be here.
 ## Commands
-> HELLO: Greets the user!
-> HELP: Provides assistance & options in regards to possible commands!
+* > HELLO: Greets the user!
+* > HELP: Provides assistance & options in regards to possible commands!
 
 ***
 That's it, our project lead hasn't really told us what else to do.
