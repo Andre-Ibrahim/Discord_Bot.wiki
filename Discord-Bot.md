@@ -11,6 +11,10 @@ It enables users to interact with pre-set messages from the Discord Bot by typin
 
 ### **Anthony Dagher - _Assistant to the Lead_** 
 * Hey! I'm the assistant manager, Andre forced me to be here.
+
+### **Keon Olszewski - _Third in Command_** 
+* We don't know yet but we love you Keon.
+
 ## Commands
 * > HELLO: Greets the user!
 * > HELP: Provides assistance & options in regards to possible commands!
